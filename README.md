@@ -22,9 +22,9 @@ InferAct infers what goal an agent appears to be pursuing and alerts the user wh
 
 [Paper](https://aclanthology.org/2025.emnlp-main.12/) · [Code](https://github.com/UKPLab/emnlp2025-inferact)
 
-### DARA (Findings of ACL 2024) · Agentic KGQA
+### DARA (Findings of ACL 2024) · Question answering over knowledge graphs
 
-DARA breaks complex questions into smaller steps and maps them to knowledge graph queries.
+DARA interleaves **task decomposition and schema grounding**. As it breaks a question into subtasks, the agent queries the graph for relevant relations and classes, then combines the resulting expressions into a single executable query.
 
 [Paper](https://aclanthology.org/2024.findings-acl.203/) · [Code](https://github.com/UKPLab/acl2024-DARA) · [Model](https://huggingface.co/UKPLab/dara-mistral-7b) · [Dataset](https://huggingface.co/datasets/UKPLab/dara)
 
