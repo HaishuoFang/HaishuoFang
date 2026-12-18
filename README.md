@@ -4,7 +4,9 @@ PhD researcher at [UKP Lab, TU Darmstadt](https://www.informatik.tu-darmstadt.de
 
 I build **reliable and verifiable LLM agents** through reinforcement learning and evidence-grounded evaluation. My research focuses on scientific peer review, detecting misaligned actions before execution, and building infrastructure for agent evaluation.
 
-## ProReviewer
+## 🔬 Selected Research
+
+### ProReviewer
 
 An **evidence-driven peer-review agent** that mirrors how human experts review papers — **investigating claims, gathering evidence, and verifying findings before forming judgments.**
 
@@ -14,19 +16,19 @@ We released the supervised fine-tuning and reinforcement learning pipeline, alon
 
 [Code](https://github.com/UKPLab/arxiv2026-ProReviewer) · [Preprint](https://arxiv.org/abs/2606.13349) · [Dataset](https://huggingface.co/datasets/UKPLab/ProReviewer-Dataset)
 
-## InferAct · Detecting misaligned actions before execution
+### InferAct · Detecting misaligned actions before execution
 
 InferAct infers what goal an agent appears to be pursuing and alerts the user when it conflicts with their request during runtime. In experiments on three tasks, we saw **up to 20% improvement in macro-F1** over baselines for detecting misaligned actions.
 
 [EMNLP 2025 paper](https://aclanthology.org/2025.emnlp-main.12/) · [Code](https://github.com/UKPLab/emnlp2025-inferact)
 
-## DARA · Agentic KGQA
+### DARA · Agentic KGQA
 
 DARA breaks complex questions into smaller steps and maps them to knowledge graph queries.
 
 [Findings of ACL 2024 paper](https://aclanthology.org/2024.findings-acl.203/) · [Code](https://github.com/UKPLab/acl2024-DARA) · [Model](https://huggingface.co/UKPLab/dara-mistral-7b) · [Dataset](https://huggingface.co/datasets/UKPLab/dara)
 
-## Open-source contributions
+## 🛠️ Open-Source Contributions
 
 | Project | My contribution | Repo stars |
 | --- | --- | :---: |
