@@ -6,7 +6,7 @@ I build **reliable and verifiable LLM agents** through reinforcement learning an
 
 ## 🔬 Selected Research
 
-### ProReviewer (arXiv 2026) · Evidence-driven scientific peer review
+### ProReviewer (arXiv 2026) · Evidence-driven agentic scientific peer review
 
 An **evidence-driven peer-review agent** that mirrors how human experts review papers — **investigating claims, gathering evidence, and verifying findings before forming judgments.**
 
@@ -22,7 +22,7 @@ We built Harbor Adapters to run diverse agent benchmarks in a common evaluation 
 
 [Paper](https://openreview.net/forum?id=x9XghoOfwL) · [Code](https://github.com/harbor-framework/harbor)
 
-### InferAct (EMNLP 2025) · Detecting misaligned actions before execution
+### InferAct (EMNLP 2025) · Detecting misaligned actions before execution for LLM agents
 
 InferAct infers what goal an agent appears to be pursuing and alerts the user when it conflicts with their request during runtime. In experiments on three tasks, we saw **up to 20% improvement in macro-F1** over baselines for detecting misaligned actions.
 
