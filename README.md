@@ -6,7 +6,7 @@ I build **reliable and verifiable LLM agents** through reinforcement learning an
 
 ## 🔬 Selected Research
 
-### ProReviewer (arXiv 2026)
+### ProReviewer (arXiv 2026) · Evidence-driven scientific peer review
 
 An **evidence-driven peer-review agent** that mirrors how human experts review papers — **investigating claims, gathering evidence, and verifying findings before forming judgments.**
 
