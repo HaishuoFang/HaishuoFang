@@ -2,7 +2,7 @@
 
 PhD researcher at [UKP Lab, TU Darmstadt](https://www.informatik.tu-darmstadt.de/ukp/) · [Google Scholar](https://scholar.google.com/citations?user=psk6FooAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/haishuo-fang-62321b160/) · [Email](mailto:fanghaishuo@outlook.com)
 
-I train LLM agents with reinforcement learning and evaluate whether their actions match user intent. I’m the first author of ProReviewer, InferAct, and DARA. My research asks how agents can verify a scientific claim before writing a review or catch a mistake before clicking “Buy now.”
+I build **reliable and verifiable LLM agents** through reinforcement learning and evidence-grounded evaluation. My research focuses on scientific peer review, detecting misaligned actions before execution, and building infrastructure for agent evaluation.
 
 ## ProReviewer · Training agents to investigate scientific claims
 
