@@ -10,7 +10,7 @@ I build **reliable and verifiable LLM agents** through reinforcement learning an
 
 - **[ProReviewer](https://github.com/UKPLab/arxiv2026-ProReviewer)** — An agent for scientific peer review that investigates papers, tracks evidence in a structured review log, and verifies claims before judging. The project includes an SFT + RL training pipeline and step-by-step review replays. [Watch a run](https://ukplab.github.io/arxiv2026-ProReviewer/) · [Paper](https://arxiv.org/abs/2606.13349)
 - **[InferAct](https://github.com/UKPLab/emnlp2025-inferact)** — Detecting and correcting LLM agent actions that diverge from user intent **before execution**. EMNLP 2025. [Paper](https://aclanthology.org/2025.emnlp-main.12/)
-- **[harbor](https://github.com/harbor-framework/harbor)** — I am a contributor of the CLI agent evaluation infrastructure - harbor.
+- **[harbor](https://github.com/harbor-framework/harbor)** — I am a contributor to Harbor, an evaluation infrastructure for CLI agents.
 
 ### 🛠️ More open-source work
 
