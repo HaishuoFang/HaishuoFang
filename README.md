@@ -16,6 +16,12 @@ We released the supervised fine-tuning and reinforcement learning pipeline, alon
 
 [Code](https://github.com/UKPLab/arxiv2026-ProReviewer) · [Preprint](https://arxiv.org/abs/2606.13349) · [Dataset](https://huggingface.co/datasets/UKPLab/ProReviewer-Dataset)
 
+### Harbor Adapters and Harbor-Index (NeurIPS 2026, Evaluations & Datasets) · Large-scale agent evaluation
+
+We built Harbor Adapters to run diverse agent benchmarks in a common evaluation framework. Harbor-Index draws challenging tasks from these benchmarks to test agents across domains.
+
+[Paper](https://openreview.net/forum?id=x9XghoOfwL) · [Code](https://github.com/harbor-framework/harbor)
+
 ### InferAct (EMNLP 2025) · Detecting misaligned actions before execution
 
 InferAct infers what goal an agent appears to be pursuing and alerts the user when it conflicts with their request during runtime. In experiments on three tasks, we saw **up to 20% improvement in macro-F1** over baselines for detecting misaligned actions.
@@ -36,6 +42,3 @@ DARA treats the **knowledge graph as an environment**. The agent explores the gr
 | [**arxiv2md**](https://github.com/timf34/arxiv2md) | I added an ar5iv fallback and fixed table extraction for arXiv-to-Markdown conversion. | [![arxiv2md stars](https://img.shields.io/github/stars/timf34/arxiv2md?style=flat-square&color=EAB54D)](https://github.com/timf34/arxiv2md/stargazers) |
 | [**UKP-SQuARE**](https://github.com/UKP-SQuARE/square-core)<br>ACL 2023 Demo | I built a knowledge graph QA skill and added support for multiple graphs with Virtuoso. | [![UKP-SQuARE stars](https://img.shields.io/github/stars/UKP-SQuARE/square-core?style=flat-square&color=EAB54D)](https://github.com/UKP-SQuARE/square-core/stargazers) |
 | [**CARE**](https://github.com/UKPLab/CARE) | I designed and integrated an LLM-as-a-judge grading pipeline for a collaborative reading platform with **2,000+ users**. | [![CARE stars](https://img.shields.io/github/stars/UKPLab/CARE?style=flat-square&color=EAB54D)](https://github.com/UKPLab/CARE/stargazers) |
-
-**Harbor Adapters and Harbor-Mix** · NeurIPS 2026, Evaluations & Datasets  
-Our work brings multiple benchmarks into a common framework for evaluating agents at scale.
