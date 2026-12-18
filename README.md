@@ -6,7 +6,7 @@ I build **reliable and verifiable LLM agents** through reinforcement learning an
 
 ## ProReviewer
 
-ProReviewer is an **evidence-driven peer-review agent**. It checks claims against the paper’s methods and results, then links each review comment to the evidence behind it.
+An **evidence-driven peer-review agent** that mirrors how human experts review papers — **investigating claims, gathering evidence, and verifying findings before forming judgments.**
 
 **[Replay a peer review →](https://ukplab.github.io/arxiv2026-ProReviewer/)** Explore five papers and follow the agent’s investigation through its structured review log.
 
