@@ -10,11 +10,9 @@ I build **reliable and verifiable LLM agents** through reinforcement learning an
 
 An **evidence-driven peer-review agent** that mirrors how human experts review papers — **investigating claims, gathering evidence, and verifying findings before forming judgments.**
 
-**[Replay a peer review →](https://ukplab.github.io/arxiv2026-ProReviewer/)** Explore five papers and follow the agent’s investigation through its structured review log.
+The project page lets you replay reviews of five papers and trace each comment back to the agent’s review log. We also released the supervised fine-tuning and reinforcement learning pipeline and a CLI skill that runs without a GPU.
 
-We released the supervised fine-tuning and reinforcement learning pipeline, along with a CLI skill you can run without a GPU.
-
-[Code](https://github.com/UKPLab/arxiv2026-ProReviewer) · [Preprint](https://arxiv.org/abs/2606.13349) · [Dataset](https://huggingface.co/datasets/UKPLab/ProReviewer-Dataset)
+**[Project Page](https://ukplab.github.io/arxiv2026-ProReviewer/)** · [Preprint](https://arxiv.org/abs/2606.13349) · [Code](https://github.com/UKPLab/arxiv2026-ProReviewer) · [Dataset](https://huggingface.co/datasets/UKPLab/ProReviewer-Dataset)
 
 ### Harbor Adapters and Harbor-Index (NeurIPS 2026, Evaluations & Datasets) · Large-scale agent evaluation
 
