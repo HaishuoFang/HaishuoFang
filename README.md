@@ -4,11 +4,13 @@ PhD researcher at [UKP Lab, TU Darmstadt](https://www.informatik.tu-darmstadt.de
 
 I build **reliable and verifiable LLM agents** through reinforcement learning and evidence-grounded evaluation. My research focuses on scientific peer review, detecting misaligned actions before execution, and building infrastructure for agent evaluation.
 
-## ProReviewer · Training agents to investigate scientific claims
+## ProReviewer
 
-**[Replay a peer review →](https://ukplab.github.io/arxiv2026-ProReviewer/)** Pick any of five papers and trace each review comment back to the evidence the agent recorded.
+ProReviewer is an **evidence-driven peer-review agent**. It checks claims against the paper’s methods and results, then links each review comment to the evidence behind it.
 
-ProReviewer uses a structured log to decide what to read next, track unanswered questions, and verify claims. We released the supervised fine-tuning and reinforcement learning pipeline, along with a CLI skill you can run without a GPU.
+**[Replay a peer review →](https://ukplab.github.io/arxiv2026-ProReviewer/)** Explore five papers and follow the agent’s investigation through its structured review log.
+
+We released the supervised fine-tuning and reinforcement learning pipeline, along with a CLI skill you can run without a GPU.
 
 [Code](https://github.com/UKPLab/arxiv2026-ProReviewer) · [Preprint](https://arxiv.org/abs/2606.13349) · [Dataset](https://huggingface.co/datasets/UKPLab/ProReviewer-Dataset)
 
